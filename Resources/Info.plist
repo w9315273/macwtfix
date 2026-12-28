@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+    <key>CFBundleDisplayName</key><string>MacWTFix</string>
+    <key>CFBundleExecutable</key><string>MacWTFix</string>
+    <key>CFBundleIdentifier</key><string>local.macwtfix.settings</string>
+    <key>CFBundleIconFile</key><string>MacWTFix.icns</string>
+    <key>CFBundleName</key><string>MacWTFix</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>0.1.4</string>
+    <key>CFBundleVersion</key><string>5</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>LSMultipleInstancesProhibited</key><true/>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+    <key>NSAccessibilityUsageDescription</key><string>允许 MacWTFix 在本机处理鼠标按键和滚动, 并在单击程序坞图标时管理窗口.</string>
+</dict>
+</plist>
